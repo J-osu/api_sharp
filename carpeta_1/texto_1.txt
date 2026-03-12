@@ -1,1 +1,1 @@
-mensaje de prueba para el texto de la carpeta 1
+mensaje de prueba para el texto de la carpeta 1 modificado por la rama 2.
